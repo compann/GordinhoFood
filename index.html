@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gordinho Food - Hambúrgeria Artesanal | Valparaíso</title>
+  <meta name="description" content="Gordinho Food Hambúrgeria - Os melhores hambúrgueres artesanais em Valparaíso 1, Ipanema. Comer bem é ser feliz!">
+  <meta name="keywords" content="hamburgueria, hamburguer artesanal, valparaíso, ipanema, gordinho food, hot dog, delivery">
+  <meta property="og:title" content="Gordinho Food - Hambúrgeria Artesanal">
+  <meta property="og:description" content="Os melhores hambúrgueres artesanais em Valparaíso! Comer bem é ser feliz!">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Pacifico&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <img src="images/logo.jpg" alt="Gordinho Food" class="pre-logo-img">
+    <div class="pre-bar-track"><div class="pre-bar-fill"></div></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">
+      <img src="images/logo.jpg" alt="Gordinho Food Hambúrgeria" class="logo-img">
+    </a>
+
+    <ul class="nav-list" id="navList">
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#promo">Promoções</a></li>
+      <li><a href="#localizacao">Localização</a></li>
+      <li><a href="#pedidos">Pedir Agora</a></li>
+    </ul>
+
+    <div class="header-actions">
+      <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20fazer%20um%20pedido!" target="_blank" class="btn btn-wa">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <div class="pulse-dot"></div>
+        Estamos Funcionando!
+      </div>
+      <img src="images/logo.jpg" alt="Gordinho Food Hambúrgeria" class="hero-logo-img">
+      <p class="hero-slogan">
+        <strong>"Comer bem é ser feliz!"</strong><br>
+        Hambúrgueres artesanais com ingredientes frescos em Valparaíso
+      </p>
+      <div class="hero-cta">
+        <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20fazer%20um%20pedido!" target="_blank" class="btn btn-wa">
+          <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
+        </a>
+        <a href="#cardapio" class="btn btn-outline">
+          <i class="fas fa-utensils"></i> Ver Cardápio
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <i class="fas fa-chevron-down"></i>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 C360,70 1080,0 1440,30 L1440,60 L0,60 Z" fill="#131313"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- STATUS BAR -->
+  <div class="status-bar">
+    <div class="stat-item">
+      <span class="stat-icon">🟢</span>
+      <div>
+        <div class="stat-label">Status</div>
+        <div class="stat-val green">Aberto Agora</div>
+      </div>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-icon">📍</span>
+      <div>
+        <div class="stat-label">Localização</div>
+        <div class="stat-val">Valparaíso 1 — Ipanema</div>
+      </div>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-icon">🍔</span>
+      <div>
+        <div class="stat-label">Especialidade</div>
+        <div class="stat-val">Hambúrguer Artesanal</div>
+      </div>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-icon">🛵</span>
+      <div>
+        <div class="stat-label">Delivery</div>
+        <div class="stat-val">iFood & WhatsApp</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CARDÁPIO ===== -->
+  <section class="section" id="cardapio">
+    <div class="container">
+      <h2 class="section-title reveal">Cardápio</h2>
+      <p class="section-subtitle reveal">Feito com amor e ingredientes selecionados</p>
+
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="smash">🍔 Smash Burgers</button>
+        <button class="tab-btn" data-tab="trad">🍔 Tradicionais</button>
+        <button class="tab-btn" data-tab="hotdog">🌭 Hot Dogs</button>
+        <button class="tab-btn" data-tab="porcoes">🍟 Porções</button>
+        <button class="tab-btn" data-tab="bebidas">🥤 Bebidas</button>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- SMASH BURGERS -->
+        <div class="menu-cat active" data-cat="smash">
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🍔</span></div>
+            <div class="m-body">
+              <div class="m-name">Clássico</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>Carne bovina 120g</li>
+                <li>Queijo cheddar</li><li>Molho da casa</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">20,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Clássico%20(R%2420,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🍔</span></div>
+            <div class="m-body">
+              <div class="m-name">Tradicional</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>Carne bovina 120g</li>
+                <li>Queijo cheddar</li><li>Molho da casa</li>
+                <li>Alface</li><li>Tomate</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">22,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Tradicional%20(R%2422,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🍔</span></div>
+            <div class="m-body">
+              <div class="m-name">Supremo</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>Carne bovina 120g</li>
+                <li>Queijo cheddar</li><li>Doritos</li>
+                <li>Bacon</li><li>Cebola roxa</li><li>Molho da casa</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">23,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Supremo%20(R%2423,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🧅</span></div>
+            <div class="m-body">
+              <div class="m-name">Onion Rings</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>Carne bovina 120g</li>
+                <li>Queijo cheddar</li><li>Onion rings</li>
+                <li>Cebola roxa</li><li>Molho da casa</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">23,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Onion%20Rings%20(R%2423,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🥓</span></div>
+            <span class="m-badge">Destaque</span>
+            <div class="m-body">
+              <div class="m-name">Smash Duplo Bacon</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>2 smash burgers 90g</li>
+                <li>Bacon em dobro</li><li>Queijo cheddar</li>
+                <li>Pickles</li><li>Molho da casa</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">27,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Smash%20Duplo%20Bacon%20(R%2427,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🥗</span></div>
+            <div class="m-body">
+              <div class="m-name">Smash Salada</div>
+              <ul class="m-ingredients">
+                <li>Pão Brioche</li><li>Smash burger 90g</li>
+                <li>Queijo cheddar</li><li>Alface</li>
+                <li>Tomate</li><li>Cebola roxa</li><li>Molho da casa</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">22,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Smash%20Salada%20(R%2422,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /smash -->
+
+        <!-- TRADICIONAIS -->
+        <div class="menu-cat" data-cat="trad">
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🥬</span></div>
+            <div class="m-body">
+              <div class="m-name">X Salada</div>
+              <ul class="m-ingredients">
+                <li>Pão hamburguer</li><li>Queijo</li>
+                <li>Presunto</li><li>Alface</li><li>Tomate</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">15,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20X%20Salada%20(R%2415,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🥓</span></div>
+            <div class="m-body">
+              <div class="m-name">X Bacon</div>
+              <ul class="m-ingredients">
+                <li>Pão hamburguer</li><li>Queijo</li>
+                <li>Presunto</li><li>Bacon</li>
+                <li>Alface</li><li>Tomate</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">18,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20X%20Bacon%20(R%2418,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🍳</span></div>
+            <div class="m-body">
+              <div class="m-name">X Egg</div>
+              <ul class="m-ingredients">
+                <li>Pão hamburguer</li><li>Queijo</li>
+                <li>Presunto</li><li>Ovo</li>
+                <li>Alface</li><li>Tomate</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">16,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20X%20Egg%20(R%2416,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img"><span class="food-emoji">🍔</span></div>
+            <span class="m-badge">Completo</span>
+            <div class="m-body">
+              <div class="m-name">X Tudo</div>
+              <ul class="m-ingredients">
+                <li>Pão hamburguer</li>
+                <li>Queijo, presunto, ovo</li>
+                <li>Bacon, milho, calabresa</li>
+                <li>Salsicha, batata palha</li>
+                <li>Alface e tomate</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">21,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20X%20Tudo%20(R%2421,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /trad -->
+
+        <!-- HOT DOGS -->
+        <div class="menu-cat" data-cat="hotdog">
+
+          <div class="m-card reveal">
+            <div class="m-card-img hotdog"><span class="food-emoji">🌭</span></div>
+            <div class="m-body">
+              <div class="m-name">Dog de Frango</div>
+              <ul class="m-ingredients">
+                <li>Pão</li><li>Frango desfiado</li>
+                <li>Milho</li><li>Queijo</li>
+                <li>Bacon</li><li>Batata palha</li><li>Catupiry</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">18,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Dog%20de%20Frango%20(R%2418,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img hotdog"><span class="food-emoji">🌭</span></div>
+            <div class="m-body">
+              <div class="m-name">Dog Simples</div>
+              <ul class="m-ingredients">
+                <li>Pão</li><li>Salsicha</li>
+                <li>Queijo</li><li>Milho</li>
+                <li>Batata palha</li><li>Catupiry</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">17,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Dog%20Simples%20(R%2417,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img hotdog"><span class="food-emoji">🌭</span></div>
+            <div class="m-body">
+              <div class="m-name">Dog Calabresa</div>
+              <ul class="m-ingredients">
+                <li>Pão</li><li>Salsicha</li>
+                <li>Queijo</li><li>Milho</li>
+                <li>Calabresa</li><li>Batata palha</li><li>Catupiry</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">16,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Dog%20Calabresa%20(R%2416,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img hotdog"><span class="food-emoji">🌭</span></div>
+            <span class="m-badge gold">Especial</span>
+            <div class="m-body">
+              <div class="m-name">Dog Especial</div>
+              <ul class="m-ingredients">
+                <li>Pão</li>
+                <li>Salsicha + frango desfiado</li>
+                <li>Queijo, milho</li>
+                <li>Bacon, calabresa</li>
+                <li>Batata palha</li><li>Catupiry</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">21,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Dog%20Especial%20(R%2421,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /hotdog -->
+
+        <!-- PORÇÕES -->
+        <div class="menu-cat" data-cat="porcoes">
+
+          <div class="m-card reveal">
+            <div class="m-card-img fries"><span class="food-emoji">🍟</span></div>
+            <div class="m-body">
+              <div class="m-name">Batata Frita 360g</div>
+              <ul class="m-ingredients">
+                <li>Batata frita crocante</li>
+                <li>360g — serve até 2 pessoas</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">16,99</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20uma%20Batata%20Frita%20360g%20(R%2416,99)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img fries"><span class="food-emoji">🧀</span></div>
+            <div class="m-body">
+              <div class="m-name">Batata c/ Mussarela</div>
+              <ul class="m-ingredients">
+                <li>Batata frita crocante</li>
+                <li>Queijo mussarela derretido</li>
+                <li>360g</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">19,99</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20Batata%20com%20Mussarela%20(R%2419,99)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img fries"><span class="food-emoji">🍟</span></div>
+            <span class="m-badge gold">Top!</span>
+            <div class="m-body">
+              <div class="m-name">Batata Cheddar Bacon</div>
+              <ul class="m-ingredients">
+                <li>Batata frita crocante</li>
+                <li>Queijo cheddar derretido</li>
+                <li>Bacon crocante</li>
+                <li>360g</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">23,99</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20Batata%20Cheddar%20e%20Bacon%20(R%2423,99)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /porcoes -->
+
+        <!-- BEBIDAS -->
+        <div class="menu-cat" data-cat="bebidas">
+
+          <div class="m-card reveal">
+            <div class="m-card-img drink"><span class="food-emoji">🥤</span></div>
+            <div class="m-body">
+              <div class="m-name">Refrigerante Lata</div>
+              <ul class="m-ingredients">
+                <li>350ml</li>
+                <li>Coca-Cola, Guaraná, Sprite</li>
+                <li>e outras opções</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">5,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Refrigerante%20Lata%20(R%245,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-card reveal">
+            <div class="m-card-img drink"><span class="food-emoji">🍾</span></div>
+            <div class="m-body">
+              <div class="m-name">Refrigerante 1,5L</div>
+              <ul class="m-ingredients">
+                <li>1,5 litros</li>
+                <li>Coca-Cola, Guaraná, Sprite</li>
+                <li>Ideal para compartilhar</li>
+              </ul>
+              <div class="m-footer">
+                <div class="m-price"><span class="cur">R$</span><span class="val">12,00</span></div>
+                <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20pedir%20um%20Refrigerante%201,5L%20(R%2412,00)!" target="_blank" class="m-order"><i class="fab fa-whatsapp"></i> Pedir</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /bebidas -->
+
+      </div><!-- /menu-grid -->
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="promo-section" id="promo">
+    <div class="container">
+      <div class="promo-card reveal">
+        <div class="promo-text">
+          <div class="promo-tag">★ Combo do Dia ★</div>
+          <div class="promo-title">Adicione Batata<br>+ Refrigerante Lata</div>
+          <p class="promo-desc">Complete qualquer lanche com batata frita crocante<br>e um refrigerante bem gelado!</p>
+          <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20adicionar%20o%20combo%20Batata%20+%20Refrigerante!" target="_blank" class="btn btn-red">
+            <i class="fab fa-whatsapp"></i> Pedir Combo
+          </a>
+        </div>
+        <div class="promo-price-wrap">
+          <div class="promo-from">por apenas</div>
+          <div class="promo-val"><small>R$</small>10,<small>00</small></div>
+        </div>
+        <div class="promo-emojis">🍟🥤</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="section section-dark" id="localizacao">
+    <div class="container">
+      <h2 class="section-title reveal">Onde Estamos</h2>
+      <p class="section-subtitle reveal">Venha nos visitar em Valparaíso!</p>
+      <div class="loc-grid">
+        <div class="loc-list">
+
+          <div class="loc-item reveal">
+            <div class="loc-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="loc-label">Endereço</div>
+              <div class="loc-val">Valparaíso 1 — Ipanema, Valparaíso de Goiás — GO</div>
+            </div>
+          </div>
+
+          <div class="loc-item reveal">
+            <div class="loc-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <div class="loc-label">WhatsApp / Telefone</div>
+              <div class="loc-val"><a href="https://wa.me/5561990446426">(61) 9 9044-6426</a></div>
+            </div>
+          </div>
+
+          <div class="loc-item reveal">
+            <div class="loc-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <div class="loc-label">Instagram</div>
+              <div class="loc-val"><a href="https://www.instagram.com/gordinhofood02/" target="_blank">@gordinhofood02</a></div>
+            </div>
+          </div>
+
+          <div class="loc-item reveal">
+            <div class="loc-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="loc-label">Horário de Funcionamento</div>
+              <div class="loc-val">Consulte pelo WhatsApp ou Instagram</div>
+            </div>
+          </div>
+
+          <div class="loc-item reveal">
+            <div class="loc-icon"><i class="fas fa-motorcycle"></i></div>
+            <div>
+              <div class="loc-label">Delivery</div>
+              <div class="loc-val">Disponível via iFood e WhatsApp</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="map-box reveal">
+          <iframe
+            src="https://maps.google.com/maps?q=Valparaíso+de+Goiás+GO+Ipanema&output=embed&z=14"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Gordinho Food — Localização">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEDIDOS / PLATAFORMAS -->
+  <section class="section" id="pedidos">
+    <div class="container">
+      <h2 class="section-title reveal">Faça Seu Pedido</h2>
+      <p class="section-subtitle reveal">Escolha a plataforma de sua preferência</p>
+      <div class="platforms">
+
+        <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20fazer%20um%20pedido!" target="_blank" class="plat-card wa reveal">
+          <i class="fab fa-whatsapp plat-icon"></i>
+          <div class="plat-name">WhatsApp</div>
+          <div class="plat-desc">Atendimento rápido e personalizado</div>
+        </a>
+
+        <a href="https://www.ifood.com.br/delivery/valparaiso-de-goias-go/gordinho-food-jardim-ipanema/6b520771-2031-4817-b527-e213cb27b1c4" target="_blank" class="plat-card if reveal">
+          <i class="fas fa-fire plat-icon"></i>
+          <div class="plat-name">iFood</div>
+          <div class="plat-desc">Peça pelo app do iFood</div>
+        </a>
+
+        <a href="https://app.anota.ai/m/CuCSlepzw" target="_blank" class="plat-card aa reveal" id="anotaai-link">
+          <i class="fas fa-clipboard-list plat-icon"></i>
+          <div class="plat-name">Anota.ai</div>
+          <div class="plat-desc">Cardápio digital online</div>
+        </a>
+
+        <a href="https://www.instagram.com/gordinhofood02/" target="_blank" class="plat-card ig reveal">
+          <i class="fab fa-instagram plat-icon"></i>
+          <div class="plat-name">Instagram</div>
+          <div class="plat-desc">Siga @gordinhofood02</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="Gordinho Food Hambúrgeria" class="footer-logo-img">
+        <p>"Comer bem é ser feliz!" Hambúrgueres artesanais com ingredientes frescos e selecionados. Localizado em Valparaíso 1 — Ipanema, servindo o melhor hambúrguer da região!</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/gordinhofood02/" target="_blank" class="soc-btn ig" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/5561990446426" target="_blank" class="soc-btn wa" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.ifood.com.br/delivery/valparaiso-de-goias-go/gordinho-food-jardim-ipanema/6b520771-2031-4817-b527-e213cb27b1c4" target="_blank" class="soc-btn if" title="iFood"><i class="fas fa-fire"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-h">Cardápio</div>
+        <ul class="footer-links">
+          <li><a href="#cardapio" onclick="switchTab('smash')">Smash Burgers</a></li>
+          <li><a href="#cardapio" onclick="switchTab('trad')">Tradicionais</a></li>
+          <li><a href="#cardapio" onclick="switchTab('hotdog')">Hot Dogs</a></li>
+          <li><a href="#cardapio" onclick="switchTab('porcoes')">Porções de Batata</a></li>
+          <li><a href="#cardapio" onclick="switchTab('bebidas')">Bebidas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-h">Contato</div>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/5561990446426">(61) 9 9044-6426</a></li>
+          <li><a href="https://www.instagram.com/gordinhofood02/" target="_blank">@gordinhofood02</a></li>
+          <li><a href="#localizacao">Valparaíso 1 — Ipanema</a></li>
+          <li><a href="https://www.ifood.com.br/delivery/valparaiso-de-goias-go/gordinho-food-jardim-ipanema/6b520771-2031-4817-b527-e213cb27b1c4" target="_blank">iFood</a></li>
+          <li><a href="https://app.anota.ai/m/CuCSlepzw" target="_blank">Anota.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <span>Gordinho Food Hambúrgeria</span>. Todos os direitos reservados.</p>
+      <p>Feito com ❤️ para o melhor hambúrguer de Valparaíso</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <div class="wa-float">
+    <span class="wa-label">Peça agora!</span>
+    <a href="https://wa.me/5561990446426?text=Olá!%20Quero%20fazer%20um%20pedido!" target="_blank" class="wa-bubble" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="back-top" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script>
+    /* ---- Preloader ---- */
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const pre = document.getElementById('preloader');
+        pre.classList.add('hide');
+        setTimeout(() => pre.remove(), 500);
+      }, 1700);
+    });
+
+    /* ---- Header scroll ---- */
+    const header = document.getElementById('header');
+    const backTop = document.getElementById('back-top');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 60;
+      header.classList.toggle('scrolled', scrolled);
+      backTop.classList.toggle('show', window.scrollY > 300);
+    });
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    /* ---- Mobile nav ---- */
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navList   = document.getElementById('navList');
+    burgerBtn.addEventListener('click', () => {
+      burgerBtn.classList.toggle('open');
+      navList.classList.toggle('open');
+    });
+    navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      burgerBtn.classList.remove('open');
+      navList.classList.remove('open');
+    }));
+
+    /* ---- Menu tabs ---- */
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const menuCats = document.querySelectorAll('.menu-cat');
+
+    function switchTab(name) {
+      tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+      menuCats.forEach(c => c.classList.toggle('active', c.dataset.cat === name));
+      // re-trigger reveal for newly shown cards
+      menuCats.forEach(c => {
+        if (c.dataset.cat === name) {
+          c.querySelectorAll('.reveal').forEach(el => {
+            el.classList.remove('visible');
+            setTimeout(() => observer.observe(el), 50);
+          });
+        }
+      });
+    }
+    tabBtns.forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+    /* ---- Scroll reveal ---- */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ---- Smooth anchor scroll ---- */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); window.scrollTo({ top: target.offsetTop - 76, behavior: 'smooth' }); }
+      });
+    });
+
+    /* ---- Active nav highlight ---- */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.nav-list a');
+    window.addEventListener('scroll', () => {
+      let cur = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+      navLinks.forEach(a => {
+        const active = a.getAttribute('href') === '#' + cur;
+        a.style.color = active ? 'var(--gold)' : '';
+      });
+    });
+  </script>
+</body>
+</html>
