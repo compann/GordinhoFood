@@ -55,9 +55,9 @@
   <section class="hero" id="home">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <div class="hero-badge">
-        <div class="pulse-dot"></div>
-        Estamos Funcionando!
+      <div class="hero-badge" id="heroBadge">
+        <div class="pulse-dot" id="badgeDot"></div>
+        <span id="badgeText">Estamos Funcionando!</span>
       </div>
       <img src="images/logo.jpg" alt="Gordinho Food Hambúrgeria" class="hero-logo-img">
       <p class="hero-slogan">
@@ -87,10 +87,10 @@
   <!-- STATUS BAR -->
   <div class="status-bar">
     <div class="stat-item">
-      <span class="stat-icon">🟢</span>
+      <span class="stat-icon" id="statusIcon">🟢</span>
       <div>
         <div class="stat-label">Status</div>
-        <div class="stat-val green">Aberto Agora</div>
+        <div class="stat-val green" id="statusVal">Aberto Agora</div>
       </div>
     </div>
     <div class="stat-sep"></div>
@@ -647,6 +647,58 @@
   </button>
 
   <script>
+    /* ---- Horário de funcionamento (Seg–Sáb 18h–23h30, horário de Brasília) ---- */
+    function isOpen() {
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Sao_Paulo',
+        weekday: 'short',
+        hour:    '2-digit',
+        minute:  '2-digit',
+        hour12:  false
+      }).formatToParts(new Date());
+
+      const day  = parts.find(p => p.type === 'weekday').value; // Mon…Sun
+      const h    = parseInt(parts.find(p => p.type === 'hour').value);
+      const m    = parseInt(parts.find(p => p.type === 'minute').value);
+      const mins = h * 60 + m;
+
+      return day !== 'Sun' && mins >= 18 * 60 && mins < 23 * 60 + 30;
+    }
+
+    function updateStatus() {
+      const open      = isOpen();
+      const badge     = document.getElementById('heroBadge');
+      const dot       = document.getElementById('badgeDot');
+      const badgeTxt  = document.getElementById('badgeText');
+      const statusVal = document.getElementById('statusVal');
+      const statusIcon= document.getElementById('statusIcon');
+
+      if (open) {
+        dot.style.background  = '#25D366';
+        dot.style.animation   = 'pulseDot 1.5s infinite';
+        badgeTxt.textContent  = 'Estamos Funcionando!';
+        badge.style.color     = 'var(--gold)';
+        badge.style.borderColor = 'rgba(255,184,0,.25)';
+        badge.style.background  = 'rgba(255,184,0,.08)';
+        statusIcon.textContent  = '🟢';
+        statusVal.textContent   = 'Aberto Agora';
+        statusVal.style.color   = '#25D366';
+      } else {
+        dot.style.background  = '#e63000';
+        dot.style.animation   = 'none';
+        badgeTxt.textContent  = 'Fechado no momento';
+        badge.style.color     = 'var(--gray)';
+        badge.style.borderColor = 'rgba(200,200,200,.15)';
+        badge.style.background  = 'rgba(255,255,255,.04)';
+        statusIcon.textContent  = '🔴';
+        statusVal.textContent   = 'Abre Seg–Sáb às 18h';
+        statusVal.style.color   = 'var(--gray)';
+      }
+    }
+
+    updateStatus();
+    setInterval(updateStatus, 60000); // re-checa a cada minuto
+
     /* ---- Preloader ---- */
     window.addEventListener('load', () => {
       setTimeout(() => {
